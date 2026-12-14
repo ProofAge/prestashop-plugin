@@ -14,6 +14,8 @@ Verify your customers' age with a selfie, an ID document or a digital identity w
 ![License](https://img.shields.io/badge/license-AFL--3.0-blue)
 [![Release](https://img.shields.io/github/v/release/ProofAge/prestashop-plugin)](https://github.com/ProofAge/prestashop-plugin/releases)
 
+[Setup guide](https://docs.proofage.net/integration/plugins/prestashop) · [proofage.net](https://proofage.net)
+
 </div>
 
 ---
